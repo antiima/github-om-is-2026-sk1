@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("program005a-max-min")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+f46871536c3a569ccf2349b20e9cb7aec91e59d8")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+d671f8fe999b586440da501551b44ed21773a9bf")]
 [assembly: System.Reflection.AssemblyProductAttribute("program005a-max-min")]
 [assembly: System.Reflection.AssemblyTitleAttribute("program005a-max-min")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

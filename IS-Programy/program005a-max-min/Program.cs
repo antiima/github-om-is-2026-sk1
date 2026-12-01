@@ -1,4 +1,5 @@
-﻿using System.Xml.Serialization;
+﻿using System.Reflection;
+using System.Xml.Serialization;
 
 string again = "a";
 
@@ -37,7 +38,9 @@ while(again.ToLower() == "a" )
     Console.Write("Zadejte horní mez (celé číslo větší nebo rovno hodnotě dolní meze): ");
     int upperBound;
     while(!int.TryParse(Console.ReadLine(), out upperBound) || upperBound < lowerBound) {
+        Console.ForegroundColor = ConsoleColor.Red;
         Console.Write("Nezadali jste celé číslo větší nebo rovno hodnotě dolní meze. Zadejte horní mez znovu: ");
+        Console.ResetColor();
     }
 
     // Rekapitulace zadaných vstupních hodnot
@@ -87,17 +90,37 @@ while(again.ToLower() == "a" )
             posMin = i;
         }
     }
-
+    int countMax = 0;
+    int countMin = 0;
+    // int[] posMaxList = new int[n];
+    // int[] posMinList = new int[n];
+    for (int i = 0; i < n ; i++)
+    {
+        if(myRandNumbs[i] == max)
+        {countMax++;    
+        }
+        else
+        {
+            countMax = 1;
+        }
+        if(myRandNumbs[i] == min)
+        {
+            countMin++;
+        }
+    }
     Console.WriteLine();
     Console.WriteLine("=============================");
     Console.WriteLine($"Maximum: {max}");
     Console.WriteLine($"Pozice prvního maxima: {posMax}");
     Console.WriteLine($"Minimum: {min}");
     Console.WriteLine($"Pozice prvního minima: {posMin}");
+    Console.WriteLine($"Počet maxim: {countMax}");
+    Console.WriteLine($"Počet minim: {countMin}");
     Console.WriteLine("=============================");
 
+
 //Vykreslení přesýpacích hodin
-if (max >= min)
+if (max >= 3)
     {
         //Vnější cyklus řídí vykreslování jednotlivých řádků
         for(int i = 0; i < max; i++)
@@ -109,26 +132,40 @@ if (max >= min)
               space = i;
               stars = max - (2*i);  
             }
-            else
+            else//i > max/2
             {//Dolní polovina obrazce - HW
-                
+            //C:\Projekty\github-om-is-2026-sk1\IS-Programy\program005a-max-min
+            ;
+              space = max - i - 1;
+              stars = max - 2*space;//good
             }
+                        if(i % 2 ==0)
+                {
+                    Console.ForegroundColor = ConsoleColor.Red;
+                }
+                else
+                {
+                    Console.ForegroundColor = ConsoleColor.Blue;
+                }
         //Samostatné vykreslení aktuálního řádku
-        //Nejprve vykreslujeme mezery
+        //Nejprve vykreslujeme mezery   
         for (int sp = 0; sp < space; sp++ )
         {
             Console.Write(" ");
+           ;
+
         }
 
         //Následně vykreslujeme hvězdičky
         for (int st = 0; st < stars; st++ )
         {
             Console.Write("*");
+            System.Threading.Thread.Sleep(System.TimeSpan.FromMilliseconds(10));
         }
         Console.WriteLine();
         }
     }
-
+Console.ResetColor();
     
 
 
