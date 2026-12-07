@@ -1,0 +1,15 @@
+C:\Projekty\github-om-is-2026-sk1\IS-Programy\program007a-Fibonacci\bin\Debug\net10.0\program007a-Fibonacci.exe
+C:\Projekty\github-om-is-2026-sk1\IS-Programy\program007a-Fibonacci\bin\Debug\net10.0\program007a-Fibonacci.deps.json
+C:\Projekty\github-om-is-2026-sk1\IS-Programy\program007a-Fibonacci\bin\Debug\net10.0\program007a-Fibonacci.runtimeconfig.json
+C:\Projekty\github-om-is-2026-sk1\IS-Programy\program007a-Fibonacci\bin\Debug\net10.0\program007a-Fibonacci.dll
+C:\Projekty\github-om-is-2026-sk1\IS-Programy\program007a-Fibonacci\bin\Debug\net10.0\program007a-Fibonacci.pdb
+C:\Projekty\github-om-is-2026-sk1\IS-Programy\program007a-Fibonacci\obj\Debug\net10.0\program007a-Fibonacci.GeneratedMSBuildEditorConfig.editorconfig
+C:\Projekty\github-om-is-2026-sk1\IS-Programy\program007a-Fibonacci\obj\Debug\net10.0\program007a-Fibonacci.AssemblyInfoInputs.cache
+C:\Projekty\github-om-is-2026-sk1\IS-Programy\program007a-Fibonacci\obj\Debug\net10.0\program007a-Fibonacci.AssemblyInfo.cs
+C:\Projekty\github-om-is-2026-sk1\IS-Programy\program007a-Fibonacci\obj\Debug\net10.0\program007a-Fibonacci.csproj.CoreCompileInputs.cache
+C:\Projekty\github-om-is-2026-sk1\IS-Programy\program007a-Fibonacci\obj\Debug\net10.0\program007a-Fibonacci.sourcelink.json
+C:\Projekty\github-om-is-2026-sk1\IS-Programy\program007a-Fibonacci\obj\Debug\net10.0\program007a-Fibonacci.dll
+C:\Projekty\github-om-is-2026-sk1\IS-Programy\program007a-Fibonacci\obj\Debug\net10.0\refint\program007a-Fibonacci.dll
+C:\Projekty\github-om-is-2026-sk1\IS-Programy\program007a-Fibonacci\obj\Debug\net10.0\program007a-Fibonacci.pdb
+C:\Projekty\github-om-is-2026-sk1\IS-Programy\program007a-Fibonacci\obj\Debug\net10.0\program007a-Fibonacci.genruntimeconfig.cache
+C:\Projekty\github-om-is-2026-sk1\IS-Programy\program007a-Fibonacci\obj\Debug\net10.0\ref\program007a-Fibonacci.dll

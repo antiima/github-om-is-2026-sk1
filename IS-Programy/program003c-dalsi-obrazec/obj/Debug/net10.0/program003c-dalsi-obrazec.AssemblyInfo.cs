@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("program003c-dalsi-obrazec")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+7912e04494eaf862ac1bcd8fea195374e623ccb6")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+5c0085fc86cf7cc707a6afdb3a518196de239737")]
 [assembly: System.Reflection.AssemblyProductAttribute("program003c-dalsi-obrazec")]
 [assembly: System.Reflection.AssemblyTitleAttribute("program003c-dalsi-obrazec")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

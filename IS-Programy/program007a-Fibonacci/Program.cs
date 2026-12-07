@@ -14,6 +14,7 @@ while(again.ToLower() == "a" )
     // Hlavička programu
     Console.WriteLine("*************************************");
     Console.WriteLine("** Generátor - max, min, hodiny ***");
+    Console.WriteLine("** Fibonacciho posloupnost ***");
     Console.WriteLine("*************************************");
     Console.WriteLine("*********** Ondřej Marušák *************");
     Console.WriteLine("*************************************");
@@ -97,11 +98,8 @@ while(again.ToLower() == "a" )
     for (int i = 0; i < n ; i++)
     {
         if(myRandNumbs[i] == max)
-        {countMax++;    
-        }
-        else
         {
-            countMax = 1;
+            countMax++;    
         }
         if(myRandNumbs[i] == min)
         {
@@ -120,6 +118,8 @@ while(again.ToLower() == "a" )
 
 int a = 0;
 int b = 1;
+int c = 0;
+int d = a + b;
 if (max <= 0)
     {
         Console.WriteLine("Nelze vypočítat Fibonacciho posloupnost pro vygenerované maximum.");
@@ -129,15 +129,38 @@ else if (max == 1)
         Console.WriteLine("Fibonacciho posloupnost pro vygenerované maximum je: 0");
     }
 else
-    {
-        for (int i = 1; i < max; i++)
+    {Console.WriteLine("Fibonacciho posloupnost pro vygenerované maximum je: ");
+    Console.WriteLine();
+        Console.ForegroundColor = ConsoleColor.Blue;
+        Console.Write($"{a},");
+        Console.ForegroundColor = ConsoleColor.Green;
+        Console.Write($"{b},");
+        Console.ResetColor();
+        while (c < max)
         {
-            
-            
+                c = a + b;
+                if (c % 2 == 0)
+            {
+                Console.ForegroundColor = ConsoleColor.Blue;
+            }
+            else
+            {
+                Console.ForegroundColor = ConsoleColor.Green;
+            }
+            if (c > max)
+            {
+                break;
+            }
+            d = d + c;
 
-
-
+        Console.Write($"{c},");
+                a = b;
+                b = c;
+                
         }
+        Console.ResetColor();
+        Console.WriteLine();
+        Console.WriteLine($"Součet Fibonacciho posloupnosti pro vygenerované maximum je: {d}");
     }
 
     // Dotaz směrem k uživateli na opakování
