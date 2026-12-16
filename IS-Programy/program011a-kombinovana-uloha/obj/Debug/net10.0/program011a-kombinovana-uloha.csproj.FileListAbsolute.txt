@@ -1,0 +1,15 @@
+C:\Users\omaru\.vscode\Projekty\github-om-is-2026-sk1\IS-Programy\program011a-kombinovana-uloha\bin\Debug\net10.0\program011a-kombinovana-uloha.exe
+C:\Users\omaru\.vscode\Projekty\github-om-is-2026-sk1\IS-Programy\program011a-kombinovana-uloha\bin\Debug\net10.0\program011a-kombinovana-uloha.deps.json
+C:\Users\omaru\.vscode\Projekty\github-om-is-2026-sk1\IS-Programy\program011a-kombinovana-uloha\bin\Debug\net10.0\program011a-kombinovana-uloha.runtimeconfig.json
+C:\Users\omaru\.vscode\Projekty\github-om-is-2026-sk1\IS-Programy\program011a-kombinovana-uloha\bin\Debug\net10.0\program011a-kombinovana-uloha.dll
+C:\Users\omaru\.vscode\Projekty\github-om-is-2026-sk1\IS-Programy\program011a-kombinovana-uloha\bin\Debug\net10.0\program011a-kombinovana-uloha.pdb
+C:\Users\omaru\.vscode\Projekty\github-om-is-2026-sk1\IS-Programy\program011a-kombinovana-uloha\obj\Debug\net10.0\program011a-kombinovana-uloha.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\omaru\.vscode\Projekty\github-om-is-2026-sk1\IS-Programy\program011a-kombinovana-uloha\obj\Debug\net10.0\program011a-kombinovana-uloha.AssemblyInfoInputs.cache
+C:\Users\omaru\.vscode\Projekty\github-om-is-2026-sk1\IS-Programy\program011a-kombinovana-uloha\obj\Debug\net10.0\program011a-kombinovana-uloha.AssemblyInfo.cs
+C:\Users\omaru\.vscode\Projekty\github-om-is-2026-sk1\IS-Programy\program011a-kombinovana-uloha\obj\Debug\net10.0\program011a-kombinovana-uloha.csproj.CoreCompileInputs.cache
+C:\Users\omaru\.vscode\Projekty\github-om-is-2026-sk1\IS-Programy\program011a-kombinovana-uloha\obj\Debug\net10.0\program011a-kombinovana-uloha.sourcelink.json
+C:\Users\omaru\.vscode\Projekty\github-om-is-2026-sk1\IS-Programy\program011a-kombinovana-uloha\obj\Debug\net10.0\program011a-kombinovana-uloha.dll
+C:\Users\omaru\.vscode\Projekty\github-om-is-2026-sk1\IS-Programy\program011a-kombinovana-uloha\obj\Debug\net10.0\refint\program011a-kombinovana-uloha.dll
+C:\Users\omaru\.vscode\Projekty\github-om-is-2026-sk1\IS-Programy\program011a-kombinovana-uloha\obj\Debug\net10.0\program011a-kombinovana-uloha.pdb
+C:\Users\omaru\.vscode\Projekty\github-om-is-2026-sk1\IS-Programy\program011a-kombinovana-uloha\obj\Debug\net10.0\program011a-kombinovana-uloha.genruntimeconfig.cache
+C:\Users\omaru\.vscode\Projekty\github-om-is-2026-sk1\IS-Programy\program011a-kombinovana-uloha\obj\Debug\net10.0\ref\program011a-kombinovana-uloha.dll
